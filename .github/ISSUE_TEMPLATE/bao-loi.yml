@@ -1,0 +1,27 @@
+name: Báo lỗi
+description: Một chỗ chạy sai so với mong đợi.
+title: "[Lỗi] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Lỗ hổng bảo mật thì đừng mở phiếu công khai, hãy gửi thư theo SECURITY.md. Không dán mật khẩu, khóa hay dữ liệu thật vào phiếu.
+  - type: textarea
+    id: cac-buoc
+    attributes:
+      label: Các bước tái hiện
+      placeholder: |
+        1. 
+        2. 
+    validations:
+      required: true
+  - type: textarea
+    id: mong-doi
+    attributes:
+      label: Mong đợi gì, thấy gì
+    validations:
+      required: true
+  - type: input
+    id: moi-truong
+    attributes:
+      label: Trình duyệt, hệ điều hành hoặc phiên bản

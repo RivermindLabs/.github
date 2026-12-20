@@ -1,0 +1,38 @@
+name: Việc cần làm
+description: Giao một việc có người phụ trách, kết quả cần đạt và người duyệt.
+title: "[Việc] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Mỗi phiếu là một việc làm xong trong vài ngày. Chọn người phụ trách ở mục Assignees. Không ghi mật khẩu, mã OTP, số CCCD, dữ liệu khách hàng hay thông tin cá nhân vào phiếu.
+  - type: textarea
+    id: muc-tieu
+    attributes:
+      label: Mục tiêu
+      description: Việc này giúp được gì, cho ai.
+    validations:
+      required: true
+  - type: textarea
+    id: xong-khi
+    attributes:
+      label: Xong khi
+      description: Tiêu chí kiểm được, mỗi dòng một tiêu chí.
+      placeholder: "- [ ] "
+    validations:
+      required: true
+  - type: input
+    id: nguoi-duyet
+    attributes:
+      label: Người duyệt
+      description: Tên GitHub của người xem lại trước khi đóng phiếu.
+  - type: input
+    id: han
+    attributes:
+      label: Hạn
+      placeholder: "2027-01-15"
+  - type: textarea
+    id: lien-quan
+    attributes:
+      label: Tài liệu và liên kết
+      description: Tệp trong kho, pull request hoặc phiếu khác.
